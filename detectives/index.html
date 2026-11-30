@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-VL13MMLPRV"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-VL13MMLPRV');
+</script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Relatos con enigmas</title>
+  <link href="https://fonts.googleapis.com/css2?family=Special+Elite&family=Playfair+Display:ital,wght@0,700;0,900;1,700&display=swap" rel="stylesheet">
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: 'Special Elite', 'Courier New', monospace;
+      color: #2b2118;
+      background:
+        radial-gradient(ellipse at 50% 0%, rgba(255, 220, 140, 0.18), transparent 60%),
+        repeating-linear-gradient(90deg, rgba(0,0,0,0.15) 0 2px, transparent 2px 90px),
+        #1c1a17;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .expediente {
+      position: relative;
+      width: min(760px, 92vw);
+      margin: 60px auto 40px;
+      padding: 56px 48px 44px;
+      background:
+        radial-gradient(circle at 85% 90%, rgba(120, 80, 30, 0.18), transparent 35%),
+        radial-gradient(circle at 10% 15%, rgba(120, 80, 30, 0.12), transparent 30%),
+        #efe3c8;
+      border-radius: 4px;
+      box-shadow: 0 20px 50px rgba(0,0,0,0.6), inset 0 0 60px rgba(120, 80, 30, 0.25);
+      transform: rotate(-0.6deg);
+    }
+
+    /* Pestaña de carpeta */
+    .expediente::before {
+      content: "EXPEDIENTE N.º 7";
+      position: absolute;
+      top: -30px;
+      left: 40px;
+      padding: 6px 22px 4px;
+      background: #e3d3ae;
+      border-radius: 6px 6px 0 0;
+      font-size: 0.95rem;
+      letter-spacing: 2px;
+      color: #5a4630;
+    }
+
+    .sello {
+      position: absolute;
+      top: 28px;
+      right: 28px;
+      padding: 6px 14px;
+      border: 3px solid #a3201d;
+      color: #a3201d;
+      font-size: 1.1rem;
+      letter-spacing: 3px;
+      transform: rotate(12deg);
+      opacity: 0.8;
+      border-radius: 4px;
+    }
+
+    .lupa {
+      font-size: 3rem;
+      line-height: 1;
+      display: block;
+      text-align: center;
+      margin-bottom: 6px;
+    }
+
+    h1 {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-weight: 900;
+      font-size: clamp(2.2rem, 7vw, 3.6rem);
+      text-align: center;
+      margin: 0 0 10px;
+      color: #1f1a14;
+      letter-spacing: 1px;
+    }
+
+    .cinta {
+      height: 14px;
+      margin: 0 -48px 28px;
+      background: repeating-linear-gradient(-45deg, #f2c200 0 22px, #1c1a17 22px 44px);
+      box-shadow: 0 2px 6px rgba(0,0,0,0.3);
+    }
+
+    .informe {
+      font-size: 1.15rem;
+      line-height: 1.7;
+      text-align: center;
+      margin: 0 auto 34px;
+      max-width: 580px;
+    }
+    .informe strong { color: #7a1916; font-weight: normal; }
+
+    .pistas {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      display: grid;
+      gap: 18px;
+    }
+
+    .pistas a {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      padding: 18px 22px;
+      background: #fffaf0;
+      border: 1px solid #cdb98f;
+      border-left: 8px solid #7a1916;
+      text-decoration: none;
+      color: #2b2118;
+      font-size: 1.2rem;
+      box-shadow: 2px 3px 0 rgba(90, 70, 48, 0.35);
+      transition: transform 0.15s, box-shadow 0.15s;
+    }
+    .pistas li:nth-child(2) a { transform: rotate(0.5deg); }
+    .pistas li:nth-child(3) a { transform: rotate(-0.4deg); }
+    .pistas a:hover, .pistas a:focus-visible {
+      transform: translateY(-3px) rotate(0deg);
+      box-shadow: 4px 8px 0 rgba(90, 70, 48, 0.35);
+      outline: none;
+    }
+    .pistas .icono { font-size: 2rem; flex-shrink: 0; }
+    .pistas .texto { flex: 1; }
+    .pistas .tipo {
+      display: block;
+      font-size: 0.85rem;
+      color: #7a6650;
+      margin-top: 2px;
+      letter-spacing: 1px;
+    }
+    .pistas .flecha { font-size: 1.4rem; color: #7a1916; }
+
+    .huella {
+      text-align: right;
+      margin-top: 28px;
+      font-size: 0.9rem;
+      color: #7a6650;
+      font-style: italic;
+    }
+
+    @media (max-width: 520px) {
+      .expediente { padding: 50px 22px 32px; }
+      .cinta { margin: 0 -22px 24px; }
+      .sello { font-size: 0.8rem; top: 14px; right: 12px; }
+    }
+  </style>
+</head>
+<body>
+
+  <main class="expediente">
+    <div class="sello">CASO RESUELTO</div>
+    <span class="lupa" aria-hidden="true">🔍</span>
+    <h1>Relatos con enigmas</h1>
+    <div class="cinta" aria-hidden="true"></div>
+
+    <p class="informe">
+      Estos textos fueron escritos por alumnos y alumnas de 7.° grado de la escuela
+      <strong>"República Francesa"</strong>.<br>
+      Coordinados por las docentes Mariana y Lorena.
+    </p>
+
+    <ul class="pistas">
+      <li>
+        <a href="detectives_de_guardapolvo_blanco.pdf" target="_blank" rel="noopener">
+          <span class="icono" aria-hidden="true">🕵️</span>
+          <span class="texto">Detectives de guardapolvo blanco en imágenes<span class="tipo">PDF</span></span>
+          <span class="flecha" aria-hidden="true">➜</span>
+        </a>
+      </li>
+      <li>
+        <a href="resoluciones.pdf" target="_blank" rel="noopener">
+          <span class="icono" aria-hidden="true">🗝️</span>
+          <span class="texto">Resoluciones de los casos<span class="tipo">PDF</span></span>
+          <span class="flecha" aria-hidden="true">➜</span>
+        </a>
+      </li>
+      <li>
+        <a href="detectives_de_Guardapolvo_Blanco_Transcripcion.docx" download>
+          <span class="icono" aria-hidden="true">📝</span>
+          <span class="texto">Textos editables en .docx<span class="tipo">Documento de Word</span></span>
+          <span class="flecha" aria-hidden="true">➜</span>
+        </a>
+      </li>
+    </ul>
+
+    <p class="huella">Archivo de la División Detectives de 7.° grado</p>
+  </main>
+
+<div id="contenedor-pie"></div>
+
+<script>
+  fetch('/pie.html')
+    .then(response => {
+      if (response.ok) return response.text();
+      throw new Error('No se pudo cargar el pie de página');
+    })
+    .then(data => {
+      document.getElementById('contenedor-pie').innerHTML = data;
+    })
+    .catch(error => console.error('Error:', error));
+</script>
+<script src="/volver.js" defer></script>
+</body>
+</html>
