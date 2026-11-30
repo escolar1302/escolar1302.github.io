@@ -209,19 +209,6 @@
     <p class="huella">Archivo de la División Detectives de 7.° grado</p>
   </main>
 
-<div id="contenedor-pie"></div>
-
-<script>
-  fetch('/pie.html')
-    .then(response => {
-      if (response.ok) return response.text();
-      throw new Error('No se pudo cargar el pie de página');
-    })
-    .then(data => {
-      document.getElementById('contenedor-pie').innerHTML = data;
-    })
-    .catch(error => console.error('Error:', error));
-</script>
 <script src="/volver.js" defer></script>
 </body>
 </html>
