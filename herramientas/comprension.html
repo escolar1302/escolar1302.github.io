@@ -98,10 +98,10 @@
 <script>
 const MAX=8000;
 const URLS={
-"4.º":["/diseno/4lengua.html"],
-"5.º":["/diseno/4lengua.html","/diseno/5lengua.html"],
-"6.º":["/diseno/4lengua.html","/diseno/5lengua.html","/diseno/6lengua.html"],
-"7.º":["/diseno/4lengua.html","/diseno/5lengua.html","/diseno/6lengua.html","/diseno/7lengua.html"]};
+"4.º":["https://escolar.com.ar/diseno/4lengua.html"],
+"5.º":["https://escolar.com.ar/diseno/4lengua.html","https://escolar.com.ar/diseno/5lengua.html"],
+"6.º":["https://escolar.com.ar/diseno/4lengua.html","https://escolar.com.ar/diseno/5lengua.html","https://escolar.com.ar/diseno/6lengua.html"],
+"7.º":["https://escolar.com.ar/diseno/4lengua.html","https://escolar.com.ar/diseno/5lengua.html","https://escolar.com.ar/diseno/6lengua.html","https://escolar.com.ar/diseno/7lengua.html"]};
 function val(n){return document.querySelector(`input[name="${n}"]:checked`)?.value||""}
 function levels(){return [...document.querySelectorAll('.level:checked')].map(x=>x.value)}
 function buildPrompt(){
