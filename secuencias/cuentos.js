@@ -151,6 +151,8 @@ const CUENTOS = [
   etiquetas: { texto2: "Escuchar audio" },
   enlaces: { texto2: "https://escolar.com.ar/para_libros/traje_emperador/el_traje_nuevo.mp3" },
   autoevaluacion: "https://escolar.com.ar/autoeva/el_traje_nuevo_del_emperador.html" },
+  { slug: "la_guerra_del_sapo_con_el_tigre", titulo: "La guerra del sapo con el tigre",
+  autor: "Cuento tradicional", genero: "Fábula y cuentos de animales" },
 ];
 
 // ------------------------------------------------------------
